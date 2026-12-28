@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">童字绘</title><desc id="desc">书本、铅笔和叶片组成的童趣课堂图案</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FAF0"/><stop offset="1" stop-color="#E9F5ED"/></linearGradient></defs>
+<rect width="1200" height="360" rx="38" fill="url(#bg)"/>
+<circle cx="1070" cy="70" r="110" fill="#F7DEAB" opacity=".55"/><circle cx="85" cy="300" r="105" fill="#CFE7DB" opacity=".75"/>
+<rect x="84" y="64" width="232" height="232" rx="56" fill="#FFFFFF"/>
+<path d="M110 130Q155 105 200 133Q245 105 290 130V244Q245 219 200 245Q155 219 110 244Z" fill="#FFF9E8" stroke="#47967D" stroke-width="9" stroke-linejoin="round"/>
+<path d="M200 134V244M133 160Q158 149 177 161M223 161Q245 150 268 160M133 187Q158 176 177 188M223 188Q245 176 268 187" stroke="#8BC5A7" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M248 95L278 106 239 191 218 208 218 181Z" fill="#E99D83" stroke="#B76D59" stroke-width="5" stroke-linejoin="round"/><path d="M218 181L239 191 218 208Z" fill="#F8DAAD"/>
+<path d="M150 115Q127 86 102 102Q118 129 150 115Z" fill="#74B899"/>
+<text x="365" y="158" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="70" font-weight="700" letter-spacing="8" fill="#276A5C">童字绘</text>
+<text x="370" y="207" font-family="Segoe UI, sans-serif" font-size="25" font-weight="600" letter-spacing="5" fill="#559482">TONGZIHUI</text>
+<text x="370" y="263" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" fill="#496B63">手写一词 · 绘出一景 · 读懂一字</text>
+<path d="M1035 255q30-45 65-18q-28 38-65 18Zm-5 2q-10-36-38-31q4 28 38 31Z" fill="#91C5A8"/><path d="M1032 258v40" stroke="#679C83" stroke-width="5" stroke-linecap="round"/>
+</svg>
